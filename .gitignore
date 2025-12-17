@@ -1,0 +1,30 @@
+# Byte-compiled / cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual envs
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS / tooling
+.DS_Store
+.idea/
+.vscode/
+
+# Python packaging / build
+*.egg-info/
+dist/
+build/
+
+# HuggingFace / transformers caches
+~/.cache/huggingface/
+.huggingface/
+
+# Local data or outputs
+*.log
+outputs/
